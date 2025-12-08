@@ -64,7 +64,7 @@ group :development, :test do
 
   # Add Capybara
   gem "capybara"
-  gem "selenium-webdriver", "~> 4.25"
+  gem "selenium-webdriver", "~> 4.39"
 end
 
 group :development do
