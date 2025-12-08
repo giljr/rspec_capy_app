@@ -350,7 +350,7 @@ GEM
       logger
     rubyzip (3.2.2)
     securerandom (0.4.1)
-    selenium-webdriver (4.38.0)
+    selenium-webdriver (4.39.0)
       base64 (~> 0.2)
       logger (~> 1.4)
       rexml (~> 3.2, >= 3.2.5)
@@ -477,7 +477,7 @@ DEPENDENCIES
   rails (~> 8.1.1)
   rspec-rails
   rubocop-rails-omakase
-  selenium-webdriver
+  selenium-webdriver (~> 4.39)
   shoulda-matchers (~> 6.0)
   solargraph
   solid_cable
