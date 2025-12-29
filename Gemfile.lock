@@ -85,7 +85,7 @@ GEM
     benchmark (0.5.0)
     bigdecimal (3.3.1)
     bindex (0.8.1)
-    bootsnap (1.19.0)
+    bootsnap (1.20.1)
       msgpack (~> 1.2)
     brakeman (7.1.1)
       racc
@@ -477,7 +477,7 @@ DEPENDENCIES
   rails (~> 8.1.1)
   rspec-rails
   rubocop-rails-omakase
-  selenium-webdriver
+  selenium-webdriver (~> 4.25)
   shoulda-matchers (~> 6.0)
   solargraph
   solid_cable
