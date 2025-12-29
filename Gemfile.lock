@@ -87,7 +87,7 @@ GEM
     bindex (0.8.1)
     bootsnap (1.19.0)
       msgpack (~> 1.2)
-    brakeman (7.1.1)
+    brakeman (7.1.2)
       racc
     builder (3.3.0)
     bundler-audit (0.9.2)
@@ -477,7 +477,7 @@ DEPENDENCIES
   rails (~> 8.1.1)
   rspec-rails
   rubocop-rails-omakase
-  selenium-webdriver
+  selenium-webdriver (~> 4.25)
   shoulda-matchers (~> 6.0)
   solargraph
   solid_cable
